@@ -1,8 +1,8 @@
 {
   "source": "data/avwap_market_latest.csv",
-  "total_rows": 3686,
-  "asof_jst": "2026-12-02",
-  "price_date": "2026-12-02",
+  "total_rows": 3689,
+  "asof_jst": "2026-12-03",
+  "price_date": "2026-12-03",
   "chunks": {
     "13": {
       "path": "data/chunks/13.csv",
@@ -94,7 +94,7 @@
     },
     "35": {
       "path": "data/chunks/35.csv",
-      "count": 39
+      "count": 38
     },
     "36": {
       "path": "data/chunks/36.csv",
@@ -118,7 +118,7 @@
     },
     "41": {
       "path": "data/chunks/41.csv",
-      "count": 46
+      "count": 45
     },
     "42": {
       "path": "data/chunks/42.csv",
@@ -194,7 +194,7 @@
     },
     "60": {
       "path": "data/chunks/60.csv",
-      "count": 58
+      "count": 57
     },
     "61": {
       "path": "data/chunks/61.csv",
@@ -214,11 +214,11 @@
     },
     "65": {
       "path": "data/chunks/65.csv",
-      "count": 62
+      "count": 66
     },
     "66": {
       "path": "data/chunks/66.csv",
-      "count": 45
+      "count": 48
     },
     "67": {
       "path": "data/chunks/67.csv",
@@ -254,7 +254,7 @@
     },
     "75": {
       "path": "data/chunks/75.csv",
-      "count": 49
+      "count": 48
     },
     "76": {
       "path": "data/chunks/76.csv",
