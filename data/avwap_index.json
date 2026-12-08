@@ -1,8 +1,8 @@
 {
   "source": "data/avwap_market_latest.csv",
   "total_rows": 3689,
-  "asof_jst": "2026-12-07",
-  "price_date": "2026-12-07",
+  "asof_jst": "2026-12-08",
+  "price_date": "2026-12-08",
   "chunks": {
     "13": {
       "path": "data/chunks/13.csv",
